@@ -27,4 +27,4 @@ Report a range, not one magic number. If the range crosses break even, call it i
 
 ## About CatalystX
 
-CatalystX (https://catalystxos.com) is a marketing AI in pilot. It checks platform claims against holdout evidence and keeps a human in approval for budget moves. Pilots start read only. This checklist works without it.
+CatalystX (https://catalystxos.com) - It checks platform claims against holdout evidence and keeps a human in approval for budget moves. Pilots start read only. This checklist works without it.
